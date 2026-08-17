@@ -1,2 +1,2 @@
-# Orders-Performance-Dashboard
-Interactive Power BI dashboard analyzing sales metrics and order performance using Star Schema.
+#Orders Performance Portfolio Project
+An interactive Power BI dashboard and data warehouse model designed to analyze sales performance, regional metrics, and order logistics.
